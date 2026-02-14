@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.profile-container {
+  display: flex;
+  height: 100vh;
+  background: #f0f2f5;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 30%;
+  background: #ffffff;
+  border-right: 1px solid #ddd;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: #f0f2f5;
+}
+
+.avatar-small {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+/* Profile content */
+.profile-content {
+  width: 70%;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.profile-card {
+  background: #ffffff;
+  width: 450px;
+  padding: 30px;
+  border-radius: 6px;
+}
+
+/* Avatar */
+.avatar-wrapper {
+  position: relative;
+  width: 140px;
+  margin: 0 auto 25px;
+}
+
+.avatar-large {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+}
+
+.camera-icon {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  background: #25d366;
+  color: white;
+  padding: 6px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.camera-icon input {
+  display: none;
+}
+
+/* Info */
+.info {
+  margin-bottom: 20px;
+}
+
+label {
+  font-size: 13px;
+  color: #008069;
+}
+
+.value {
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.edit-input {
+  width: 100%;
+  padding: 8px;
+  font-size: 15px;
+  border: none;
+  border-bottom: 2px solid #25d366;
+  outline: none;
+}
+
+.hint {
+  font-size: 12px;
+  color: #667781;
+  margin-bottom: 25px;
+}
